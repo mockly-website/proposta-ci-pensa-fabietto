@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Ci pensa Fabietto — Trattoria e ristorante a San Gavino Monreale (bozza Mockly)</title>
+<meta name="description" content="Bozza non ufficiale preparata da Mockly per Ci pensa Fabietto, trattoria e ristorante in Via Roma a San Gavino Monreale.">
+<meta name="theme-color" content="#2A0E15">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23E2A93B'/%3E%3Cpath d='M20 40c0-9 5-16 12-16s12 7 12 16' fill='none' stroke='%235B1424' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/young-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="salta" href="#cosa">Vai ai contenuti</a>
+
+<div class="bozza" role="note" data-bozza>
+  <p><strong>Bozza non ufficiale preparata da Mockly:</strong> non è il sito ufficiale di Ci pensa Fabietto.</p>
+</div>
+
+<!-- Barra fissa: prossimo pensiero + Chiama -->
+<nav class="dock" aria-label="Spostamento tra le schermate">
+  <a class="dock__avanti" href="#cosa" data-avanti>
+    <span class="dock__nuv"><s data-avanti-testo>Cosa mangio?</s></span>
+    <svg class="dock__freccia" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span class="vh" data-avanti-sr>Vai alla schermata successiva</span>
+  </a>
+  <a class="dock__chiama" href="tel:+393494139188">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M6.6 3.5h2.7l1.4 4-1.9 1.3a11 11 0 0 0 5.4 5.4l1.3-1.9 4 1.4v2.7a2.2 2.2 0 0 1-2.4 2.2A15.5 15.5 0 0 1 4.4 5.9 2.2 2.2 0 0 1 6.6 3.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+    <span>Chiama</span>
+  </a>
+</nav>
+
+<!-- Catena di puntini (scia della nuvoletta): salto diretto, da 900 px -->
+<nav class="rail" aria-label="Schermate">
+  <ol>
+    <li><a href="#inizio"><span class="vh">Inizio</span></a></li>
+    <li><a href="#cosa"><span class="vh">Cosa mangio</span></a></li>
+    <li><a href="#piatto"><span class="vh">Cosa c'è nel piatto</span></a></li>
+    <li><a href="#voto"><span class="vh">Il voto su Google</span></a></li>
+    <li><a href="#ora"><span class="vh">Gli orari</span></a></li>
+    <li><a href="#dove"><span class="vh">Dove siamo</span></a></li>
+    <li><a href="#chiama"><span class="vh">Chiamare</span></a></li>
+  </ol>
+</nav>
+
+<main id="top">
+
+<!-- 0 · COPERTINA ───────────────────────────────────────── -->
+<section class="sch apri attiva" id="inizio" aria-labelledby="titolo" data-q="Dove mangio oggi?">
+  <p class="stato" data-stato aria-live="polite"><span class="stato__punto" aria-hidden="true"></span><span data-stato-testo>Controllo gli orari…</span></p>
+
+  <h1 id="titolo">
+    <span class="h1__non">Non ci pensi tu.</span>
+    <span class="h1__ci">Ci pensa</span>
+    <span class="h1__nome">Fabietto</span>
+  </h1>
+
+  <p class="apri__sotto">Trattoria e ristorante a San Gavino Monreale. «Tradizione e fantasia, gentilezza e cortesia»: così si presentano su Facebook.</p>
+
+  <div class="apri__scena">
+    <div class="sole" aria-hidden="true"></div>
+    <img class="ritratto" src="img/logo-fabio.webp" width="320" height="320" alt="Il logo di Ci pensa Fabietto: un cuoco con la barba, grembiule e fazzoletto al collo, a braccia conserte.">
+    <p class="nuv nuv--apri" aria-hidden="true"><s>Dove mangio oggi?</s></p>
+  </div>
+</section>
+
+<!-- 1 · COSA MANGIO ─────────────────────────────────────── -->
+<section class="sch cosa" id="cosa" aria-labelledby="t-cosa" data-q="Cosa mangio?">
+  <p class="nuv"><s>Cosa mangio?</s></p>
+
+  <h2 id="t-cosa" class="ris">
+    <span class="cosa__num" data-conta="16">16</span><span class="cosa__euro" aria-label="euro">€</span>
+    <span class="cosa__chi">il menù del giorno</span>
+  </h2>
+
+  <ul class="lavagna ris" style="--i:2">
+    <li>coperto</li>
+    <li>un primo</li>
+    <li>un secondo</li>
+    <li>acqua o vino della casa</li>
+  </ul>
+
+  <div class="cosa__note ris" style="--i:3">
+    <p>Formula letta nelle loro grafiche di novembre–dicembre 2025. <span class="da-confermare">da confermare</span></p>
+    <p>Su Google Maps la fascia di prezzo indicata è 20–30 € a persona.</p>
+  </div>
+</section>
+
+<!-- 2 · COSA C'È NEL PIATTO ─────────────────────────────── -->
+<section class="sch piatto" id="piatto" aria-labelledby="t-piatto" data-q="Ma cosa c'è nel piatto?">
+  <p class="nuv"><s>Ma cosa c'è nel piatto?</s></p>
+
+  <h2 id="t-piatto" class="ris">Di mare, di terra, <span>di stagione.</span></h2>
+
+  <figure class="ft ft--a ris" style="--i:1">
+    <img src="img/fritto-gamberi.webp" width="900" height="1200" loading="lazy" alt="Piatto bianco con pesce fritto, gamberi, fette di limone e foglie di basilico.">
+  </figure>
+  <figure class="ft ft--b ris" style="--i:2">
+    <img src="img/vongole-bottarga.webp" width="900" height="1004" loading="lazy" alt="Piatto nero con vongole, pomodorini e bottarga grattugiata, accompagnato da una sfoglia croccante.">
+  </figure>
+
+  <div class="elenco ris" style="--i:3">
+    <div>
+      <h3>Primi</h3>
+      <ul>
+        <li>Trofie carciofi e bottarga</li>
+        <li>Malloreddus alla campidanese</li>
+        <li>Fregola alla pescatora</li>
+        <li>Farfalle all'amatriciana</li>
+        <li>Ravioli ricotta, zafferano e pomodoro</li>
+        <li>Orecchiette ai cardoncelli e cinghiale</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Secondi</h3>
+      <ul>
+        <li>Gamberoni al vino bianco</li>
+        <li>Tagliata di manzo, rucola e grana</li>
+        <li>Cotoletta di pollo</li>
+        <li>Insalata di mare</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="piatto__note ris" style="--i:4">
+    <p><strong>Esempi dai menù di nov–dic 2025.</strong> Il menù cambia: sono piatti già comparsi nelle loro grafiche, non il menù di oggi. Su Google Maps risultano tra i più citati gli <em>spaghetti ai ricci</em> e le <em>seppie alla griglia</em>.</p>
+    <p class="credito">Foto dal profilo Google Maps del locale. Da confermare il permesso d'uso.</p>
+  </div>
+</section>
+
+<!-- 3 · SI MANGIA BENE ──────────────────────────────────── -->
+<section class="sch voto" id="voto" aria-labelledby="t-voto" data-q="Si mangia bene?">
+  <p class="nuv"><s>Si mangia bene?</s></p>
+
+  <h2 id="t-voto" class="ris">
+    <span class="voto__num">4,7</span>
+    <span class="voto__su">su 5, su Google</span>
+  </h2>
+
+  <div class="piatti ris" style="--i:1" role="img" aria-label="Voto 4,7 su 5">
+    <i></i><i></i><i></i><i></i><i></i>
+  </div>
+  <p class="voto__quanti ris" style="--i:2">154 recensioni <span>(letto a dicembre 2026)</span></p>
+
+  <blockquote class="cit cit--a ris" style="--i:3">Ci capiti per caso e ci torni per scelta.</blockquote>
+  <blockquote class="cit cit--b ris" style="--i:4">Piatti ben conditi, materie prime gustose.</blockquote>
+  <p class="voto__fonte ris" style="--i:5">Frammenti di due recensioni su Google, senza i nomi di chi le ha scritte.</p>
+</section>
+
+<!-- 4 · A CHE ORA ───────────────────────────────────────── -->
+<section class="sch ora" id="ora" aria-labelledby="t-ora" data-q="A che ora?">
+  <p class="nuv"><s>A che ora?</s></p>
+
+  <h2 id="t-ora" class="ris">Pranzo tutti i giorni tranne lunedì. <span>Venerdì e sabato anche cena.</span></h2>
+
+  <p class="stato stato--ora ris" data-stato aria-live="off" style="--i:1"><span class="stato__punto" aria-hidden="true"></span><span data-stato-testo>Controllo gli orari…</span></p>
+
+  <table class="orari">
+    <caption class="vh">Orari di apertura</caption>
+    <thead class="vh"><tr><th scope="col">Giorno</th><th scope="col">Orari</th></tr></thead>
+    <tbody>
+      <tr data-g="1" style="--i:1"><th scope="row">Lunedì</th><td class="chiuso">chiuso</td></tr>
+      <tr data-g="2" style="--i:2"><th scope="row">Martedì</th><td><span>12:15–15:00</span></td></tr>
+      <tr data-g="3" style="--i:3"><th scope="row">Mercoledì</th><td><span>12:15–15:00</span></td></tr>
+      <tr data-g="4" style="--i:4"><th scope="row">Giovedì</th><td><span>12:15–15:00</span></td></tr>
+      <tr data-g="5" style="--i:5"><th scope="row">Venerdì</th><td><span>12:15–15:00</span> <b aria-hidden="true">·</b> <span>20:15–23:00</span></td></tr>
+      <tr data-g="6" style="--i:6"><th scope="row">Sabato</th><td><span>12:15–15:00</span> <b aria-hidden="true">·</b> <span>20:15–23:00</span></td></tr>
+      <tr data-g="0" style="--i:7"><th scope="row">Domenica</th><td><span>12:15–15:00</span></td></tr>
+    </tbody>
+  </table>
+
+  <p class="ora__nota ris" style="--i:8">Orari come risultano su Google Maps (dicembre 2026). A agosto il locale ha chiuso per ferie: meglio una telefonata.</p>
+</section>
+
+<!-- 5 · DOVE VADO ───────────────────────────────────────── -->
+<section class="sch dove" id="dove" aria-labelledby="t-dove" data-q="Dove vado?">
+  <p class="nuv"><s>Dove vado?</s></p>
+
+  <h2 id="t-dove" class="ris">Via Roma<span>, San Gavino Monreale.</span></h2>
+
+  <div class="dove__dati ris" style="--i:1">
+    <address>Via Roma · 09037 San Gavino Monreale (SU)</address>
+    <p class="civico"><span class="da-confermare da-confermare--chiaro">civico da confermare</span> Google Maps indica il 253; Facebook, Instagram e Tripadvisor indicano il 208.</p>
+    <p class="servizi">Tavoli all'aperto · Asporto · Ingresso accessibile in sedia a rotelle</p>
+    <div class="azioni">
+      <a class="tasto tasto--chiaro" href="https://www.google.com/maps/search/?api=1&amp;query=39.552706,8.7917161" rel="noopener">Apri in Google Maps</a>
+      <button class="tasto tasto--vuoto-chiaro" type="button" data-mappa aria-expanded="false">Mostra la mappa qui</button>
+    </div>
+  </div>
+
+  <figure class="ft ft--sala sala ris" style="--i:2">
+    <img src="img/sala.webp" width="1100" height="619" loading="lazy" alt="La sala del locale: pareti giallo ocra, pilastro bordeaux, un mobile bianco con bicchieri e un frigo bibite, piante verdi.">
+    <div class="sala__mappa" data-mappa-box hidden></div>
+    <figcaption>La sala (foto dal profilo Google Maps del locale).</figcaption>
+  </figure>
+</section>
+
+<!-- 6 · CHIAMA ──────────────────────────────────────────── -->
+<section class="sch chiama" id="chiama" aria-labelledby="t-chiama" data-q="Prenoto sul sito?">
+  <p class="nuv"><s>Prenoto sul sito?</s></p>
+
+  <h2 id="t-chiama" class="ris">Si chiama.</h2>
+
+  <p class="chiama__num ris" style="--i:1"><a href="tel:+393494139188">349 413 9188</a></p>
+
+  <div class="azioni ris" style="--i:2">
+    <a class="tasto" href="tel:+393494139188">Chiama ora</a>
+    <a class="tasto tasto--vuoto" href="https://wa.me/393494139188" rel="noopener">WhatsApp <span class="da-confermare">da confermare</span></a>
+  </div>
+
+  <p class="chiama__nota ris" style="--i:3">Non si prenota online. In una loro grafica del 2024 si prenotava per il pranzo dalle 10:30 alle 13:00. <span class="da-confermare">da confermare</span></p>
+
+  <footer class="piede ris" style="--i:4">
+    <p><strong>Bozza non ufficiale preparata da Mockly</strong> per proporre un sito a Ci pensa Fabietto. Non è il sito ufficiale e non è stata approvata dal locale.</p>
+    <p>Dati da Google Maps, Facebook e Instagram del locale (dicembre 2026). Logo e foto sono dei rispettivi titolari, usati solo per questa bozza.</p>
+  </footer>
+</section>
+
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
